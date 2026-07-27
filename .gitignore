@@ -1,0 +1,36 @@
+# Sensitive personal data — NEVER commit.
+# Contains a full copy of the local iMessage database (chat.db) and derived
+# artifacts (embeddings, indexes, extracted text). All of it is private PII.
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Derived index / embedding artifacts
+index/
+embeddings/
+*.faiss
+*.npy
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+*.egg-info/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
+
+# Claude Code local settings (machine-specific permission grants, not portable)
+.claude/settings.local.json
