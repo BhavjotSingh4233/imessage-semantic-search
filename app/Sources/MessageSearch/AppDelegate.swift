@@ -393,7 +393,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         //     a silent no-op (Deeplink.swift) — which is why the shape check is strict.
         //     And `resolve` must prefer message-level while leaving `url(for:)`, the
         //     thread-level fallback, byte-identical to what it always returned.
-        let anchorGUID = "23A4B265-2BB5-4CAB-A2CF-07FE3FE05685"
+        let anchorGUID = "AAAAAAAA-1111-2222-3333-444444444444"
         let anchored = Self.fakeResult(kind: "group", key: "chat123456789012345",
                                        anchorGUID: anchorGUID)
         check(Deeplink.messageURL(for: anchored)?.absoluteString

@@ -147,9 +147,9 @@ come up.
 
 | result has | URL fired via `NSWorkspace.open` | lands on |
 | --- | --- | --- |
-| an `anchor_guid` | `sms://open?message-guid=<message.guid>` — e.g. `sms://open?message-guid=61DE3D4E-57F7-409A-A77B-2A4E55DA7A17` | **that message, centred in its thread** |
+| an `anchor_guid` | `sms://open?message-guid=<message.guid>` — e.g. `sms://open?message-guid=DEADBEEF-1234-4A5B-8C9D-1234567890AB` | **that message, centred in its thread** |
 | no `anchor_guid`, `1:1` | `imessage://<handle>` — e.g. `imessage://+15551234567`, `imessage://a@icloud.com` | bottom of that person's thread |
-| no `anchor_guid`, `group` | `sms://open?groupid=<chat_identifier>` — e.g. `sms://open?groupid=chat904519596956091353` | bottom of that group thread |
+| no `anchor_guid`, `group` | `sms://open?groupid=<chat_identifier>` — e.g. `sms://open?groupid=chat123456789012345` | bottom of that group thread |
 
 The message-level URL carries **no thread identifier** — Messages resolves the
 owning conversation from the GUID itself, group or `1:1` — which is why one open

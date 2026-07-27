@@ -141,16 +141,16 @@ length `0 … k`:
   {
     "chunk_id": 75830,
     "similarity": 0.657102,
-    "chat_label": "Group: +19257911746, someone@icloud.com",
+    "chat_label": "Group: +15559876543, someone@icloud.com",
     "chat_kind": "group",
     "chat_ids": [15],
-    "conversation_key": "chat904519596956091353",
-    "participants": ["+19257911746", "someone@icloud.com"],
+    "conversation_key": "chat123456789012345",
+    "participants": ["+15559876543", "someone@icloud.com"],
     "start_local": "2024-06-02 16:31:05",
     "end_local": "2024-06-02 16:31:41",
     "n_messages": 2,
     "text": "Alice: are we doing dinner tonight\nMe: yeah 7pm works",
-    "anchor_guid": "61DE3D4E-57F7-409A-A77B-2A4E55DA7A17"
+    "anchor_guid": "DEADBEEF-1234-4A5B-8C9D-1234567890AB"
   }
 ]
 ```
