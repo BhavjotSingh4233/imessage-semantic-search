@@ -1,0 +1,5 @@
+sentence-transformers==5.6.1
+sqlite-vec==0.1.9
+fastapi==0.140.0
+uvicorn[standard]==0.51.0
+pytypedstream==0.1.0
